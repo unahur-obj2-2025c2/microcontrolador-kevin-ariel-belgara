@@ -1,4 +1,4 @@
-2package ar.unahur.edu.obj2.patroncommand;
+package ar.unahur.edu.obj2.patroncommand;
 
 public class Main {
     public static void main(String[] args) {
