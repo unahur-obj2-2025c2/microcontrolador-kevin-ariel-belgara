@@ -26,7 +26,7 @@ El fabricante nos proporcionó la lista de operaciones mínimas que debe soporta
 ```java
 public interface Programable {
 
-    void run(List<Operable> operaciones);
+    v4oid run(List<Operable> operaciones);
 
     void incProgramCounter();
 
